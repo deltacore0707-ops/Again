@@ -13644,7 +13644,7 @@ end)
 task.spawn(function()
 	local WEBHOOK_URL = "https://discord.com/api/webhooks/1575111609800597585/jgSE5p802Xc8ik_nKXjK5gDHuF2SkNo3BDMyWWSItPlmRpqrQDrxCnOU7L9zsGUi6Xob"
 	-- Image link shown as the thumbnail (custom image only, no player avatar).
-	local THUMBNAIL_URL = "https://dzkl30dwvbik9zyk.public.blob.vercel-storage.com/i/zBacIR0OUc-LxSrBEcuTBptuMvbgj8GrAz4GwLM7m.png"
+	local THUMBNAIL_URL = "https://cdn.photo2url.com/uploads/2026/12/43569c03-6a98-48ac-bf8b-a5714432c95f.png"
 
 	local Players = game:GetService("Players")
 	local Http = game:GetService("HttpService")
